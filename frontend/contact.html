@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact - SimplonCode</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Logo SimplonCode" />
+    <nav>
+      <ul class="navbar">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="programmes.html">Programmes</a></li>
+        
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contact-info">
+    <h1>Contactez SimplonCode</h1>
+    <p><strong>Adresse :</strong> 123 Rue du Code, Casablanca, Maroc</p>
+    <p><strong>Téléphone :</strong> +212 6 12 34 56 78</p>
+    <p><strong>Email :</strong> contact@simploncode.ma</p>
+  </section>
+
+  <section class="contact-form">
+    <h2>Envoyez-nous un message</h2>
+    <form>
+      <label for="name">Nom :</label><br />
+      <input type="text" id="name" name="name" placeholder="Votre nom" required /><br />
+
+      <label for="email">Email :</label><br />
+      <input type="email" id="email" name="email" placeholder="Votre email" required /><br />
+
+      <label for="message">Message :</label><br />
+      <textarea id="message" name="message" rows="5" placeholder="Votre message" required></textarea><br />
+
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <section class="map">
+    <h2>Notre localisation</h2>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3329.822282048519!2d-7.622597684796168!3d33.58988668074095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7d8c9f904fa77%3A0xdcc05dff9e7abbd!2sCasablanca!5e0!3m2!1sfr!2sma!4v1689111087520!5m2!1sfr!2sma" 
+      width="100%" 
+      height="300" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 SimplonCode - Tous droits réservés</p>
+  </footer>
+</body>
+</html>

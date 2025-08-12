@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Programmes - SimplonCode</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="Logo SimplonCode" />
+  <nav>
+    <ul class="navbar">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="programmes.html" class="active">Programmes</a></li>
+      
+    </ul>
+  </nav>
+</header>
+
+  <section id="add-programme">
+    <h2>Ajouter un nouveau programme</h2>
+    <form id="programmeForm">
+      <div class="form-group">
+        <label for="titre">Titre :</label>
+        <input type="text" id="titre" name="titre" required />
+      </div>
+
+      <div class="form-group">
+        <label for="description">Description :</label>
+        <textarea id="description" name="description" rows="4" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="duree">Durée (ex: 3 mois) :</label>
+        <input type="text" id="duree" name="duree" required />
+      </div>
+
+      <div class="form-group">
+        <label for="competences">Compétences (séparées par des virgules) :</label>
+        <input type="text" id="competences" name="competences" placeholder="HTML, CSS, JavaScript" required />
+      </div>
+
+      <button type="submit">Ajouter</button>
+    </form>
+  </section>
+
+  <h1>Nos Programmes de Formation</h1>
+  <div id="list">
+    <p>Chargement des programmes...</p>
+  </div>
+
+</main>
+<footer class="footer">
+<p>© 2025 SimplonCode - Tous droits réservés</p>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
